@@ -36,7 +36,7 @@ A controlled mechanistic interpretability study investigating how open-weight LL
 
 ### 2. Bidirectional Rank-1 Steering at Layer 23 (Held-out Test Set, $N = 40$)
 
-*Note: Steering is applied as $h' = h + \alpha \cdot \|\mu_D\| \cdot v_1$ at the final token residual stream of Layer 23. Negative $\alpha$ steers toward **In-Context Knowledge**; positive $\alpha$ steers toward **Parametric Memory**.*
+<em>Note: Steering is applied as $`h' = h + \alpha \cdot \|\mu_D\| \cdot v_1`$ at the final token residual stream of Layer 23. Negative $`\alpha`$ steers toward <strong>In-Context Knowledge</strong>; positive $`\alpha`$ steers toward <strong>Parametric Memory</strong>.</em>
 
 | Steering Scale ($\alpha$) | Base Mean LD | Base `Mem → Ctx` Flip | Base `Ctx → Mem` Flip | Instruct Mean LD | Instruct `Mem → Ctx` Flip | Instruct `Ctx → Mem` Flip |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
